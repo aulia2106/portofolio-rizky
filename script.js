@@ -3,7 +3,7 @@ document.addEventListener('DOMContentLoaded', () => {
   document.getElementById('year').textContent = new Date().getFullYear();
 
   (function hitungUmur(){
-    const lahir = new Date(2006, 11, 19);
+    const lahir = new Date(2006, 11, 19); 
     const now = new Date();
     let umur = now.getFullYear() - lahir.getFullYear();
     const belumUlangTahun =
@@ -75,24 +75,21 @@ document.addEventListener('DOMContentLoaded', () => {
 
   sections.forEach(sec => navObserver.observe(sec));
 
-  async function salin(text){
+  const copyBtn = document.getElementById('copyEmailBtn');
+  const copyLabel = document.getElementById('copyEmailLabel');
+  const emailAddress = '252410102106@mail.unej.ac.id';
+
+  copyBtn.addEventListener('click', async () => {
     try {
-      await navigator.clipboard.writeText(text);
+      await navigator.clipboard.writeText(emailAddress);
     } catch (err) {
       const temp = document.createElement('textarea');
-      temp.value = text;
+      temp.value = emailAddress;
       document.body.appendChild(temp);
       temp.select();
       document.execCommand('copy');
       document.body.removeChild(temp);
     }
-  }
-
-  const copyBtn = document.getElementById('copyEmailBtn');
-  const copyLabel = document.getElementById('copyEmailLabel');
-
-  copyBtn.addEventListener('click', async () => {
-    await salin('252410102106@mail.unej.ac.id');
     copyBtn.classList.add('is-copied');
     copyLabel.textContent = 'Email tersalin!';
     setTimeout(() => {
@@ -103,13 +100,24 @@ document.addEventListener('DOMContentLoaded', () => {
 
   document.querySelectorAll('.js-copy').forEach(btn => {
     btn.addEventListener('click', async () => {
-      await salin(btn.dataset.copy);
+      const text = btn.dataset.copy;
+      try {
+        await navigator.clipboard.writeText(text);
+      } catch (err) {
+        const temp = document.createElement('textarea');
+        temp.value = text;
+        document.body.appendChild(temp);
+        temp.select();
+        document.execCommand('copy');
+        document.body.removeChild(temp);
+      }
       btn.textContent = 'Tersalin!';
       setTimeout(() => { btn.textContent = 'Salin'; }, 2000);
     });
   });
 
-  document.getElementById('backToTop').addEventListener('click', () => {
+  const backToTop = document.getElementById('backToTop');
+  backToTop.addEventListener('click', () => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   });
 
