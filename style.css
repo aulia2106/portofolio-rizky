@@ -1,4 +1,10 @@
+<<<<<<< HEAD
 
+=======
+/* ==========================================================
+   TOKENS
+   ========================================================== */
+>>>>>>> 2224c833c37af83fdd7c3e7e6f18b2ddd10fc0a2
 :root{
   --ink: #3B1E2B;
   --ink-soft: #8A5F72;
@@ -66,6 +72,12 @@ img{ max-width: 100%; display: block; }
   *{ animation-duration: 0.001ms !important; transition-duration: 0.001ms !important; scroll-behavior: auto !important; }
 }
 
+<<<<<<< HEAD
+=======
+/* ==========================================================
+   LAYOUT HELPERS
+   ========================================================== */
+>>>>>>> 2224c833c37af83fdd7c3e7e6f18b2ddd10fc0a2
 .section-inner{ max-width: var(--maxw); margin: 0 auto; padding: 0 24px; }
 .section-inner--narrow{ max-width: 640px; }
 
@@ -75,11 +87,23 @@ img{ max-width: 100%; display: block; }
 .section-title{ font-size: clamp(1.7rem, 3vw, 2.2rem); font-style: italic; }
 .section-sub{ color: var(--ink-soft); margin-top: 10px; max-width: 56ch; font-size: 1.02rem; }
 
+<<<<<<< HEAD
+=======
+/* ==========================================================
+   PROGRESS BAR
+   ========================================================== */
+>>>>>>> 2224c833c37af83fdd7c3e7e6f18b2ddd10fc0a2
 .progress-bar{
   position: fixed; top: 0; left: 0; height: 3px; width: 0%;
   background: var(--pink); z-index: 1000; transition: width .1s linear;
 }
 
+<<<<<<< HEAD
+=======
+/* ==========================================================
+   HEADER
+   ========================================================== */
+>>>>>>> 2224c833c37af83fdd7c3e7e6f18b2ddd10fc0a2
 .site-header{
   position: sticky; top: 0; z-index: 100;
   background: color-mix(in srgb, var(--paper) 88%, transparent);
@@ -128,6 +152,12 @@ img{ max-width: 100%; display: block; }
 .nav-toggle.is-open span:nth-child(2){ opacity: 0; }
 .nav-toggle.is-open span:nth-child(3){ transform: translateY(-6px) rotate(-45deg); }
 
+<<<<<<< HEAD
+=======
+/* ==========================================================
+   HERO
+   ========================================================== */
+>>>>>>> 2224c833c37af83fdd7c3e7e6f18b2ddd10fc0a2
 .hero{
   max-width: var(--maxw); margin: 0 auto; padding: 72px 24px 48px;
   display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 56px; align-items: start;
@@ -150,6 +180,10 @@ img{ max-width: 100%; display: block; }
 .btn-ghost{ background: transparent; border-color: var(--line); color: var(--ink); }
 .btn-ghost:hover{ border-color: var(--pink); }
 
+<<<<<<< HEAD
+=======
+/* POSTCARD */
+>>>>>>> 2224c833c37af83fdd7c3e7e6f18b2ddd10fc0a2
 .postcard{
   background: var(--card);
   border: 1px dashed var(--blush);
@@ -159,12 +193,23 @@ img{ max-width: 100%; display: block; }
   position: relative;
 }
 .postcard-stamp{
+<<<<<<< HEAD
   display: block;
   width: 100%;
   aspect-ratio: 16 / 7;
   object-fit: cover;
   border-radius: var(--radius-sm);
   margin-bottom: 18px;
+=======
+  position: absolute;
+  top: 18px; right: 18px;
+  width: 64px; height: 64px;
+  border: 2px dashed var(--blush);
+  border-radius: 8px;
+  object-fit: cover;
+  padding: 4px;
+  transform: rotate(6deg);
+>>>>>>> 2224c833c37af83fdd7c3e7e6f18b2ddd10fc0a2
 }
 .postcard-mark{
   display: inline-block;
@@ -179,6 +224,10 @@ img{ max-width: 100%; display: block; }
 .postcard-title{
   font-size: 1.7rem;
   margin-bottom: 20px;
+<<<<<<< HEAD
+=======
+  padding-right: 60px;
+>>>>>>> 2224c833c37af83fdd7c3e7e6f18b2ddd10fc0a2
 }
 .postcard-list{ margin: 0; display: flex; flex-direction: column; gap: 12px; }
 .postcard-row{ display: flex; flex-direction: column; gap: 2px; border-top: 1px dashed var(--line); padding-top: 10px; }
@@ -193,6 +242,12 @@ img{ max-width: 100%; display: block; }
 .btn-copy:hover{ border-color: var(--pink); color: var(--pink-deep); }
 .btn-copy.is-copied{ background: color-mix(in srgb, var(--pink) 16%, transparent); border-color: var(--pink); color: var(--pink-deep); }
 
+<<<<<<< HEAD
+=======
+/* ==========================================================
+   STRIP
+   ========================================================== */
+>>>>>>> 2224c833c37af83fdd7c3e7e6f18b2ddd10fc0a2
 .strip{ border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); background: var(--paper-alt); }
 .strip-inner{
   max-width: var(--maxw); margin: 0 auto; padding: 28px 24px;
@@ -202,6 +257,12 @@ img{ max-width: 100%; display: block; }
 .strip-value{ font-family: var(--font-display); font-size: 1.8rem; color: var(--pink-deep); }
 .strip-label{ font-size: .82rem; color: var(--ink-soft); }
 
+<<<<<<< HEAD
+=======
+/* ==========================================================
+   STORY CARD
+   ========================================================== */
+>>>>>>> 2224c833c37af83fdd7c3e7e6f18b2ddd10fc0a2
 .story-card{
   margin: 32px 0 0;
   background: var(--card);
@@ -216,6 +277,12 @@ img{ max-width: 100%; display: block; }
   color: var(--ink);
 }
 
+<<<<<<< HEAD
+=======
+/* ==========================================================
+   TIMELINE
+   ========================================================== */
+>>>>>>> 2224c833c37af83fdd7c3e7e6f18b2ddd10fc0a2
 .timeline{ list-style: none; margin: 32px 0 0; padding: 0; position: relative; }
 .timeline::before{
   content: ""; position: absolute; left: 5px; top: 6px; bottom: 6px; width: 2px; background: var(--line);
@@ -235,6 +302,12 @@ img{ max-width: 100%; display: block; }
   padding: 3px 10px; border-radius: 999px;
 }
 
+<<<<<<< HEAD
+=======
+/* ==========================================================
+   TABS (Organisasi / Hobi)
+   ========================================================== */
+>>>>>>> 2224c833c37af83fdd7c3e7e6f18b2ddd10fc0a2
 .tabs{ display: flex; gap: 8px; margin-top: 32px; border-bottom: 1px solid var(--line); }
 .tab-btn{
   background: transparent; border: none; border-bottom: 2px solid transparent;
@@ -263,6 +336,12 @@ img{ max-width: 100%; display: block; }
 .chip-card h3{ font-size: 1.02rem; }
 .chip-card p{ color: var(--ink-soft); font-size: .88rem; margin-top: 6px; }
 
+<<<<<<< HEAD
+=======
+/* ==========================================================
+   CONTACT
+   ========================================================== */
+>>>>>>> 2224c833c37af83fdd7c3e7e6f18b2ddd10fc0a2
 .contact-form{ margin-top: 32px; display: flex; flex-direction: column; gap: 18px; }
 .form-row{ display: flex; flex-direction: column; gap: 6px; }
 .form-row label{ font-size: .85rem; font-weight: 600; color: var(--ink-soft); }
@@ -276,11 +355,23 @@ img{ max-width: 100%; display: block; }
 .form-success{ font-size: .9rem; color: var(--pink-deep); margin-top: -4px; }
 .form-success.is-hidden{ display: none; }
 
+<<<<<<< HEAD
 .contact-address{
   margin-top: 32px; padding-top: 24px; border-top: 1px solid var(--line);
   font-size: .88rem; color: var(--ink-soft);
 }
 
+=======
+.contact-direct{
+  margin-top: 32px; padding-top: 24px; border-top: 1px solid var(--line);
+  display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 14px;
+}
+.contact-address{ font-size: .88rem; color: var(--ink-soft); }
+
+/* ==========================================================
+   FOOTER
+   ========================================================== */
+>>>>>>> 2224c833c37af83fdd7c3e7e6f18b2ddd10fc0a2
 .site-footer{
   border-top: 1px solid var(--line); padding: 24px; display: flex; align-items: center;
   justify-content: space-between; max-width: var(--maxw); margin: 0 auto; color: var(--ink-soft); font-size: .85rem;
@@ -290,6 +381,12 @@ img{ max-width: 100%; display: block; }
   background: var(--card); color: var(--ink); cursor: pointer;
 }
 
+<<<<<<< HEAD
+=======
+/* ==========================================================
+   RESPONSIVE
+   ========================================================== */
+>>>>>>> 2224c833c37af83fdd7c3e7e6f18b2ddd10fc0a2
 @media (max-width: 900px){
   .hero{ grid-template-columns: 1fr; }
   .postcard{ max-width: 460px; }
@@ -305,6 +402,10 @@ img{ max-width: 100%; display: block; }
   .main-nav.is-open{ opacity: 1; transform: translateY(0); pointer-events: auto; }
   .nav-toggle{ display: flex; }
   .strip-inner{ grid-template-columns: repeat(2, 1fr); }
+<<<<<<< HEAD
+=======
+  .contact-direct{ flex-direction: column; align-items: flex-start; }
+>>>>>>> 2224c833c37af83fdd7c3e7e6f18b2ddd10fc0a2
 }
 
 @media (max-width: 480px){
@@ -312,4 +413,9 @@ img{ max-width: 100%; display: block; }
   .hero{ padding-top: 48px; }
   .hero-cta{ flex-direction: column; align-items: stretch; }
   .btn{ justify-content: center; }
+<<<<<<< HEAD
 }
+=======
+  .postcard-stamp{ width: 52px; height: 52px; }
+}
+>>>>>>> 2224c833c37af83fdd7c3e7e6f18b2ddd10fc0a2

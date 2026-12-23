@@ -1,9 +1,22 @@
 document.addEventListener('DOMContentLoaded', () => {
 
+<<<<<<< HEAD
   document.getElementById('year').textContent = new Date().getFullYear();
 
   (function hitungUmur(){
     const lahir = new Date(2006, 11, 19); 
+=======
+  /* ==========================================================
+     1. TAHUN FOOTER
+     ========================================================== */
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  /* ==========================================================
+     2. UMUR OTOMATIS (dari tanggal lahir)
+     ========================================================== */
+  (function hitungUmur(){
+    const lahir = new Date(2006, 11, 19); // 19 Desember 2006 (bulan index 0)
+>>>>>>> 2224c833c37af83fdd7c3e7e6f18b2ddd10fc0a2
     const now = new Date();
     let umur = now.getFullYear() - lahir.getFullYear();
     const belumUlangTahun =
@@ -13,6 +26,12 @@ document.addEventListener('DOMContentLoaded', () => {
     document.getElementById('ageValue').textContent = umur + ' th';
   })();
 
+<<<<<<< HEAD
+=======
+  /* ==========================================================
+     3. DARK / LIGHT MODE (localStorage)
+     ========================================================== */
+>>>>>>> 2224c833c37af83fdd7c3e7e6f18b2ddd10fc0a2
   const themeToggle = document.getElementById('themeToggle');
   const root = document.documentElement;
   const savedTheme = localStorage.getItem('portfolio-theme');
@@ -30,6 +49,12 @@ document.addEventListener('DOMContentLoaded', () => {
     localStorage.setItem('portfolio-theme', next);
   });
 
+<<<<<<< HEAD
+=======
+  /* ==========================================================
+     4. MOBILE NAV TOGGLE
+     ========================================================== */
+>>>>>>> 2224c833c37af83fdd7c3e7e6f18b2ddd10fc0a2
   const navToggle = document.getElementById('navToggle');
   const mainNav = document.getElementById('mainNav');
 
@@ -47,6 +72,12 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
+<<<<<<< HEAD
+=======
+  /* ==========================================================
+     5. SCROLL PROGRESS BAR
+     ========================================================== */
+>>>>>>> 2224c833c37af83fdd7c3e7e6f18b2ddd10fc0a2
   const progressBar = document.getElementById('progressBar');
   function updateProgress(){
     const scrollTop = window.scrollY;
@@ -57,6 +88,12 @@ document.addEventListener('DOMContentLoaded', () => {
   window.addEventListener('scroll', updateProgress, { passive: true });
   updateProgress();
 
+<<<<<<< HEAD
+=======
+  /* ==========================================================
+     6. ACTIVE NAV LINK ON SCROLL (Intersection Observer)
+     ========================================================== */
+>>>>>>> 2224c833c37af83fdd7c3e7e6f18b2ddd10fc0a2
   const sections = ['tentang', 'pendidikan', 'organisasi', 'kontak']
     .map(id => document.getElementById(id))
     .filter(Boolean);
@@ -75,6 +112,12 @@ document.addEventListener('DOMContentLoaded', () => {
 
   sections.forEach(sec => navObserver.observe(sec));
 
+<<<<<<< HEAD
+=======
+  /* ==========================================================
+     7. TABS - ORGANISASI / HOBI
+     ========================================================== */
+>>>>>>> 2224c833c37af83fdd7c3e7e6f18b2ddd10fc0a2
   const tabButtons = document.querySelectorAll('.tab-btn');
   tabButtons.forEach(btn => {
     btn.addEventListener('click', () => {
@@ -93,6 +136,12 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
+<<<<<<< HEAD
+=======
+  /* ==========================================================
+     8. SALIN EMAIL
+     ========================================================== */
+>>>>>>> 2224c833c37af83fdd7c3e7e6f18b2ddd10fc0a2
   const copyBtn = document.getElementById('copyEmailBtn');
   const copyLabel = document.getElementById('copyEmailLabel');
   const emailAddress = '252410102106@mail.unej.ac.id';
@@ -116,6 +165,12 @@ document.addEventListener('DOMContentLoaded', () => {
     }, 2000);
   });
 
+<<<<<<< HEAD
+=======
+  /* ==========================================================
+     9. VALIDASI FORM KONTAK (tanpa reload)
+     ========================================================== */
+>>>>>>> 2224c833c37af83fdd7c3e7e6f18b2ddd10fc0a2
   const form = document.getElementById('contactForm');
   const formSuccess = document.getElementById('formSuccess');
 
@@ -164,6 +219,12 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   });
 
+<<<<<<< HEAD
+=======
+  /* ==========================================================
+     10. BACK TO TOP
+     ========================================================== */
+>>>>>>> 2224c833c37af83fdd7c3e7e6f18b2ddd10fc0a2
   const backToTop = document.getElementById('backToTop');
   backToTop.addEventListener('click', () => {
     window.scrollTo({ top: 0, behavior: 'smooth' });

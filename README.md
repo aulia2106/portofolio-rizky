@@ -43,3 +43,55 @@ portfolio-rizky/
 └── README.md
 ```
 
+<<<<<<< HEAD
+=======
+## Cara Menjalankan Lokal
+
+1. Download / clone folder ini.
+2. Buka index.html langsung di browser, atau pakai live server (disarankan):
+   ```bash
+   npx serve .
+   ```
+
+## Cara Push ke GitHub
+
+```bash
+cd portfolio-rizky
+git init
+git add .
+git commit -m "Portofolio pribadi - HTML CSS JS"
+git branch -M main
+git remote add origin https://github.com/USERNAME/NAMA-REPO.git
+git push -u origin main
+```
+
+## Cara Deploy (pilih salah satu)
+
+**Netlify (drag & drop, paling cepat)**
+1. Buka app.netlify.com/drop
+2. Drag folder portfolio-rizky ke halaman tersebut
+3. Link live otomatis muncul
+
+**GitHub Pages**
+1. Push dulu ke GitHub
+2. Masuk ke repo -> Settings -> Pages
+3. Pilih branch main, folder /root -> Save
+4. Link aktif di https://USERNAME.github.io/NAMA-REPO/
+
+**Vercel**
+1. Buka vercel.com/new
+2. Import repo GitHub kamu
+3. Framework preset: Other -> Deploy
+
+## Teknologi
+
+- HTML5 (semantic tags)
+- CSS3 murni (custom properties, flexbox, grid, prefers-color-scheme, prefers-reduced-motion)
+- JavaScript vanilla (DOM manipulation, localStorage, IntersectionObserver, form validation)
+- Font: DM Serif Display & Plus Jakarta Sans via Google Fonts
+
+## Kontak
+
+- Email: 252410102106@mail.unej.ac.id
+- Asal: Pasuruan, Jawa Timur
+>>>>>>> 2224c833c37af83fdd7c3e7e6f18b2ddd10fc0a2
